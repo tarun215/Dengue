@@ -1,0 +1,5 @@
+Metric,XGBoost,Random Forest
+Accuracy,0.7885,0.7586
+Precision,0.7602,0.6787
+Recall,0.721,0.7613
+F1-score,0.7401,0.7176
